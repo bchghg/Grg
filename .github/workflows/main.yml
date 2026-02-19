@@ -7,7 +7,7 @@ on:
         required: true
       file_name:
         required: true
-        default: 'saduh'
+        default: '1e'
 
 jobs:
   upload:
